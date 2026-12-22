@@ -15,7 +15,7 @@ export function pageMetadata(locale: Locale, page: PageKey, metaKey: MetaKey): M
   const dict = getDictionary(locale);
   const meta = dict.meta[metaKey];
   const canonical = `${SITE_URL}${pathFor(locale, page)}`;
-  const image = `${SITE_URL}/opengraph-image`;
+  const image = `${SITE_URL}/images/og.png`;
 
   const languages: Record<string, string> = {
     "x-default": `${SITE_URL}${pathFor("en", page)}`,

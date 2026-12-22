@@ -9,3 +9,6 @@ next-env.d.ts
 *.tsbuildinfo
 .freebuff
 .cloud-attachments
+/freebuff-sites-build/
+/.open-next/
+/.wrangler/

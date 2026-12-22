@@ -701,3 +701,140 @@ html[dir="rtl"] .index-mark::after {
     display: none;
   }
 }
+
+/* --------------------------------------------------------------------------
+   Phone ergonomics: touch targets, readable labels, safe areas
+   -------------------------------------------------------------------------- */
+
+@media (max-width: 680px) {
+  /* Controls people tap most reach the 44px touch size. */
+  .icon-btn,
+  .menu-toggle {
+    width: 44px;
+    height: 44px;
+  }
+
+  .sound-toggle {
+    width: 44px;
+    padding: 0;
+  }
+
+  .logo {
+    min-height: 44px;
+  }
+
+  .bottle-view-btn {
+    min-height: 40px;
+    padding-inline: 0.72rem;
+  }
+
+  .catalog-filter,
+  .catalog-toggle,
+  .catalog-quote {
+    min-height: 44px;
+  }
+
+  .map-pill {
+    min-height: 40px;
+  }
+
+  .map-node {
+    width: 40px;
+    height: 40px;
+  }
+
+  .globe-marker {
+    min-height: 40px;
+  }
+
+  /* Text links get a taller tap area without a bigger font. */
+  .btn-link {
+    padding-block: 0.55rem;
+  }
+
+  .mobile-menu a,
+  .mobile-menu button {
+    display: flex;
+    align-items: center;
+    min-height: 44px;
+  }
+
+  .footer-links a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 40px;
+  }
+
+  /* The next-step panel kept 5px of its grid outside the phone view. */
+  .audience-next {
+    padding: 1.25rem;
+    overflow: clip;
+  }
+
+  .audience-next > * {
+    min-width: 0;
+  }
+
+  /* No 300 ms wait for a second tap on links, buttons and cards. */
+  a,
+  button,
+  .chip,
+  .catalog-card,
+  .map-node {
+    touch-action: manipulation;
+  }
+
+  /* Nothing smaller than about 11px on a phone. */
+  .eyebrow,
+  .hero-eyebrow,
+  .story-kicker,
+  .world-tag,
+  .partner-area-role,
+  .collection-role,
+  .catalog-tray-label,
+  .service-note,
+  .chip {
+    font-size: 0.74rem;
+    letter-spacing: 0.09em;
+  }
+
+  .field label {
+    font-size: 0.72rem;
+  }
+
+  .map-node-label {
+    font-size: 0.62rem;
+  }
+
+  .globe-marker-label {
+    font-size: 0.66rem;
+  }
+
+  /* 16px inputs stop iOS from zooming the page when a field gets focus. */
+  .field input,
+  .field select,
+  .field textarea {
+    font-size: 1rem;
+    min-height: 48px;
+  }
+
+  .field textarea {
+    min-height: 8.5rem;
+  }
+
+  /* Keep controls clear of the notch and the home bar. */
+  .site-header {
+    padding-top: max(10px, env(safe-area-inset-top));
+    padding-left: max(12px, env(safe-area-inset-left));
+    padding-right: max(12px, env(safe-area-inset-right));
+  }
+
+  .mobile-menu {
+    padding-bottom: max(2.5rem, calc(env(safe-area-inset-bottom) + 1.5rem));
+    overscroll-behavior: contain;
+  }
+
+  .footer-bottom {
+    padding-bottom: max(1.5rem, env(safe-area-inset-bottom));
+  }
+}

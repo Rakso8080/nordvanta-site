@@ -885,6 +885,11 @@ const en = {
       lead: "Use the form and we will reply by email. You can also write to us directly if you prefer.",
       directLabel: "Business email",
     },
+    downloads: {
+      brief: "One-page partner brief (PDF)",
+      assets: "Brand assets (ZIP)",
+      note: "Both files use confirmed facts only. Open items are marked “To be confirmed”.",
+    },
   },
   about: {
     hero: {
@@ -1029,6 +1034,37 @@ const en = {
       ],
     },
   },
+  faq: {
+    eyebrow: "Questions and answers",
+    titleLines: ["Questions,", "answered plainly."],
+    lead: "Six short answers to what partners ask first. Nothing here is an offer for sale.",
+    items: [
+      {
+        q: "Is NORDVANTA water for sale now?",
+        a: "No. The water is a concept in development. We do not claim a source, a bottling facility or availability.",
+      },
+      {
+        q: "Where does the water come from?",
+        a: "The concept is inspired by Jotunheimen in Norway. We do not claim a water source or a bottling facility there. Any origin is published only after it is verified.",
+      },
+      {
+        q: "What can NORDVANTA source from Norway?",
+        a: "We can explore water, food, design, wool, culture and gifts, and outdoor products through our network. These categories show sourcing potential. They are not a shop, and availability is confirmed per product.",
+      },
+      {
+        q: "Which markets do you focus on?",
+        a: "The United Arab Emirates, Qatar and Saudi Arabia are our priority markets. We approach them through dialogue with local partners. We do not claim active operations.",
+      },
+      {
+        q: "How do I start a partnership?",
+        a: "Send the enquiry form. We reply by email with the questions we need: your market, your channel, volumes and timeline. Every step is agreed in writing.",
+      },
+      {
+        q: "What happens to my details?",
+        a: "We use them only to answer your enquiry. We do not sell them or use them for marketing. Read the privacy note on this page.",
+      },
+    ],
+  },
   form: {
     name: "Contact person",
     namePh: "Your full name",
@@ -1052,6 +1088,7 @@ const en = {
     submitting: "Sending…",
     privacy: "We use your details only to answer this enquiry.",
     privacyLink: "Read the privacy note",
+    preferEmail: "Prefer email? Write to us directly:",
     types: [
       { value: "water", label: "Water partnership" },
       { value: "sourcing", label: "Product sourcing" },

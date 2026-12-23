@@ -885,6 +885,11 @@ const no = {
       lead: "Bruk skjemaet, så svarer vi på e-post. Du kan også skrive direkte til oss hvis du foretrekker det.",
       directLabel: "Forretnings-e-post",
     },
+    downloads: {
+      brief: "Partnersammendrag på én side (PDF)",
+      assets: "Merkevareressurser (ZIP)",
+      note: "Begge filene bruker bare bekreftede fakta. Åpne punkter er merket «Bekreftes senere».",
+    },
   },
   about: {
     hero: {
@@ -1029,6 +1034,37 @@ const no = {
       ],
     },
   },
+  faq: {
+    eyebrow: "Spørsmål og svar",
+    titleLines: ["Spørsmål,", "besvart enkelt."],
+    lead: "Seks korte svar på det partnere spør om først. Ingenting her er et salgstilbud.",
+    items: [
+      {
+        q: "Er NORDVANTA-vannet til salgs nå?",
+        a: "Nei. Vannet er et konsept under utvikling. Vi hevder ingen kilde, ingen tappeanlegg og ingen tilgjengelighet.",
+      },
+      {
+        q: "Hvor kommer vannet fra?",
+        a: "Konseptet er inspirert av Jotunheimen i Norge. Vi hevder ingen vannkilde eller tappeanlegg der. Opprinnelse publiseres bare når den er bekreftet.",
+      },
+      {
+        q: "Hva kan NORDVANTA skaffe fra Norge?",
+        a: "Vi kan utforske vann, mat, design, ull, kultur og gaver, og friluftsprodukter gjennom nettverket vårt. Kategoriene viser innkjøpspotensial. De er ikke en butikk, og tilgjengelighet bekreftes per produkt.",
+      },
+      {
+        q: "Hvilke markeder satser dere på?",
+        a: "De forente arabiske emirater, Qatar og Saudi-Arabia er prioritetsmarkedene våre. Vi tilnærmer oss dem gjennom dialog med lokale partnere. Vi hevder ikke aktiv drift.",
+      },
+      {
+        q: "Hvordan starter jeg et partnerskap?",
+        a: "Send henvendelsesskjemaet. Vi svarer på e-post med spørsmålene vi trenger: marked, kanal, volum og tidsplan. Hvert steg avtales skriftlig.",
+      },
+      {
+        q: "Hva skjer med opplysningene mine?",
+        a: "Vi bruker dem bare for å svare på henvendelsen. Vi selger dem ikke og bruker dem ikke til markedsføring. Les personvernerklæringen på denne siden.",
+      },
+    ],
+  },
   form: {
     name: "Kontaktperson",
     namePh: "Fullt navn",
@@ -1052,6 +1088,7 @@ const no = {
     submitting: "Sender…",
     privacy: "Vi bruker opplysningene dine bare for å besvare denne henvendelsen.",
     privacyLink: "Les om personvern",
+    preferEmail: "Foretrekker du e-post? Skriv til oss direkte:",
     types: [
       { value: "water", label: "Vannpartnerskap" },
       { value: "sourcing", label: "Produktinnkjøp" },

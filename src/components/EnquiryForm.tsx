@@ -409,6 +409,14 @@ export default function EnquiryForm({
             {f.privacy}{" "}
             <Link href={`/${locale}/contact/#privacy`}>{f.privacyLink}</Link>
           </p>
+          <p className="form-direct">
+            {f.preferEmail}{" "}
+            {CONTACT.email ? (
+              <a href={`mailto:${CONTACT.email}`}>{CONTACT.email}</a>
+            ) : (
+              <span className="detail-tbc">{dict.common.toBeConfirmed}</span>
+            )}
+          </p>
           <button type="submit" className="btn btn-navy" disabled={status === "submitting"}>
             {status === "submitting" ? f.submitting : f.submit}
             <Arrow />

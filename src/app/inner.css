@@ -842,3 +842,72 @@ html[lang="ar"] .privacy-item dd {
   text-underline-offset: 3px;
   word-break: break-word;
 }
+
+/* --------------------------------------------------------------------------
+   FAQ, direct email line and downloads
+   -------------------------------------------------------------------------- */
+
+.faq-note {
+  margin-top: clamp(3rem, 7vw, 5.5rem);
+  padding-top: clamp(2rem, 4vw, 3rem);
+  border-top: 1px solid rgba(16, 30, 42, 0.14);
+}
+
+.faq-list {
+  margin-top: 2rem;
+}
+
+.faq-item {
+  padding: 1.35rem 0;
+  border-bottom: 1px solid rgba(16, 30, 42, 0.12);
+}
+
+.faq-item dt {
+  font-family: var(--font-cormorant), Georgia, serif;
+  font-size: clamp(1.2rem, 2.2vw, 1.5rem);
+  line-height: 1.25;
+  color: #101e2a;
+}
+
+.faq-item dd {
+  margin-top: 0.5rem;
+  max-width: 62ch;
+  line-height: 1.65;
+  color: rgba(16, 30, 42, 0.78);
+}
+
+.form-direct {
+  margin-top: 0.45rem;
+  font-size: 0.85rem;
+  line-height: 1.5;
+  color: #4d5c64;
+}
+
+.form-direct a {
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  word-break: break-word;
+}
+
+.downloads {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem 1.75rem;
+  margin-top: 1.5rem;
+}
+
+.downloads-note {
+  margin-top: 0.6rem;
+  max-width: 48ch;
+  font-size: 0.8rem;
+  opacity: 0.65;
+}
+
+.faq-item dd {
+  margin-inline-start: 0;
+}
+
+#faq {
+  scroll-margin-top: 6rem;
+}

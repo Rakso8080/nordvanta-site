@@ -259,6 +259,19 @@ export default async function PartnershipsPage({ params, searchParams }: Props) 
                   </span>
                 </div>
               </Reveal>
+              <Reveal delay={200}>
+                <div className="downloads">
+                  <a className="btn-link" href="/downloads/nordvanta-partner-brief.pdf" download>
+                    {p.downloads.brief}
+                    <Arrow />
+                  </a>
+                  <a className="btn-link" href="/downloads/nordvanta-brand-assets.zip" download>
+                    {p.downloads.assets}
+                    <Arrow />
+                  </a>
+                </div>
+                <p className="downloads-note">{p.downloads.note}</p>
+              </Reveal>
             </div>
             <Reveal delay={100}>
               <PartnershipWizard dict={dict} extras={x} locale={locale} defaultType={initialType} />

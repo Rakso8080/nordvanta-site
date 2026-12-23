@@ -48,7 +48,10 @@ export const metadata: Metadata = {
   title: "NORDVANTA — Norwegian Origin. Global Appeal.",
   description:
     "NORDVANTA is a Norwegian brand and export partner: premium Norwegian mountain water inspired by Jotunheimen, and exceptional Norwegian products for international markets.",
-  icons: { icon: "/icon.svg" },
+  icons: {
+    icon: [{ url: "/icon.svg", type: "image/svg+xml" }],
+    apple: [{ url: "/images/icon-512.png", sizes: "512x512" }],
+  },
   robots: { index: true, follow: true },
 };
 

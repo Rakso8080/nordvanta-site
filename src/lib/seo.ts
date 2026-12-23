@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { LOCALES, SITE_URL, pathFor, type Locale, type PageKey } from "@/config/site";
 import { getDictionary } from "@/i18n";
 
-type MetaKey = "home" | "water" | "products" | "partnerships" | "about" | "contact";
+type MetaKey = "home" | "water" | "products" | "partnerships" | "about" | "contact" | "legal";
 
 const OG_LOCALES: Record<Locale, string> = {
   en: "en_GB",

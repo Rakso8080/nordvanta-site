@@ -26,6 +26,7 @@ export const PAGES = [
   "partnerships",
   "about",
   "contact",
+  "legal",
 ] as const;
 export type PageKey = (typeof PAGES)[number];
 

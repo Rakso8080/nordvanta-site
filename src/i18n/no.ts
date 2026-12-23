@@ -3,6 +3,11 @@ const no = {
   name: "Norsk",
   meta: {
     siteName: "NORDVANTA",
+    legal: {
+      title: "Juridisk, personvern og status — NORDVANTA",
+      description:
+        "Personvernerklæring, informasjon om informasjonskapsler, selskapsdetaljer og status for konseptnettstedet til NORDVANTA.",
+    },
     home: {
       title: "NORDVANTA — Norsk fjellvann og eksportpartner",
       description:
@@ -45,6 +50,7 @@ const no = {
     partnerships: "Partnerskap",
     about: "Om oss",
     contact: "Kontakt",
+    legal: "Juridisk",
     enquire: "Send en henvendelse",
     menu: "Meny",
     close: "Lukk",
@@ -94,6 +100,109 @@ const no = {
     concept: "Konseptvisualisering",
     flagship: "Flaggskip",
     scroll: "Rull",
+  },
+  legal: {
+    hero: {
+      eyebrow: "Juridisk",
+      titleLines: ["Juridisk, personvern", "og status."],
+      lead: "Hva dette nettstedet er i dag, hva vi gjør med opplysningene du sender, og hvilket selskap som er ansvarlig.",
+    },
+    status: {
+      eyebrow: "Status for prosjektet",
+      title: "Et konsept under utvikling.",
+      lead: "NORDVANTA er et konsept under utvikling. Her ser du hva som er bestemt, og hva som fortsatt er åpent.",
+      items: [
+        {
+          label: "Merkevare og retning",
+          text: "Merkevaren NORDVANTA, det visuelle uttrykket og modellen som eksportpartner er definert.",
+        },
+        {
+          label: "Norsk fjellvann",
+          text: "Vannet er et konsept inspirert av Jotunheimen. Det er en visualisering, ikke et produkt for salg. Kilde, anlegg og spesifikasjon er ikke bekreftet eller publisert.",
+        },
+        {
+          label: "Produkter og markeder",
+          text: "Produktkategoriene viser muligheter for innkjøp. De er ikke en butikk. De forente arabiske emirater, Qatar og Saudi-Arabia er prioritetsmarkeder, ikke aktive markeder.",
+        },
+        {
+          label: "Åpne punkter",
+          text: "Kilde og eierskap, tappeanlegg, tilgjengelighet, laboratorieanalyser, sertifiseringer og priser er ikke bekreftet. De publiseres bare når de er kontrollert.",
+        },
+      ],
+    },
+    privacy: {
+      eyebrow: "Personvern",
+      title: "Slik behandler vi opplysningene dine.",
+      lead: "Her forklarer vi hva som skjer med opplysningene du sender til NORDVANTA, og hvilke rettigheter du har.",
+      items: [
+        {
+          label: "Hva vi samler inn",
+          text: "Opplysningene du fyller inn i skjemaet: navn, selskap, land, e-postadresse, type henvendelse, produkter, anslåtte mengder og meldingen din. Vi bruker også IP-adressen din en kort stund for å stoppe spam.",
+        },
+        {
+          label: "Hvorfor vi bruker dem",
+          text: "Bare for å svare på henvendelsen din og følge opp forretningssamtalen.",
+        },
+        {
+          label: "Grunnlag",
+          text: "Vi behandler opplysningene fordi du ba oss kontakte deg, og fordi vi trenger dem for å svare på en forretningshenvendelse.",
+        },
+        {
+          label: "Hvem som ser dem",
+          text: "Teamet i NORDVANTA, og e-posttjenesten som leverer skjemameldingen til innboksen vår. Vi selger ikke opplysningene og bruker dem ikke til markedsføring.",
+        },
+        {
+          label: "Hvor de lagres",
+          text: "Skjemaet sender en e-post til innboksen til NORDVANTA, og meldingen blir liggende der. E-postleverandøren vår behandler den på våre vegne.",
+        },
+        {
+          label: "Hvor lenge vi oppbevarer dem",
+          text: "Bare så lenge vi trenger dem for å svare på henvendelsen og følge den opp.",
+        },
+        {
+          label: "Rettighetene dine",
+          text: "Du kan be om innsyn, retting eller sletting. Du kan også klage til Datatilsynet. Skriv til oss først.",
+        },
+        {
+          label: "Statistikk",
+          text: "Nettstedet laster ingen statistikkverktøy med mindre det er satt opp. Når det er satt opp, bruker vi et verktøy uten informasjonskapsler.",
+        },
+      ],
+    },
+    cookies: {
+      eyebrow: "Informasjonskapsler",
+      title: "Informasjonskapsler og teknologi.",
+      lead: "Hva nettstedet lagrer på enheten din, og hva det ikke lagrer.",
+      items: [
+        {
+          label: "Ingen sporing",
+          text: "Nettstedet setter ingen informasjonskapsler for annonsering eller sporing. Vi lagrer ikke språkvalget ditt i en informasjonskapsel.",
+        },
+        {
+          label: "Andre parter",
+          text: "Er et statistikkverktøy satt opp, bruker det ikke informasjonskapsler. Skriftene lastes fra dette nettstedet, ikke fra en ekstern skriftstjeneste.",
+        },
+        {
+          label: "Tekniske logger",
+          text: "Leverandøren vår fører korte tekniske logger, blant annet IP-adresse, for å holde nettstedet tilgjengelig og trygt.",
+        },
+      ],
+    },
+    company: {
+      eyebrow: "Selskapsdetaljer",
+      title: "Hvem som er ansvarlig for opplysningene.",
+      lead: "NORDVANTA i Norge er ansvarlig for opplysningene du sender gjennom dette nettstedet.",
+      rows: {
+        name: "Selskapsnavn",
+        country: "Land",
+        email: "E-post for virksomheten",
+        location: "Forretningsadresse",
+        org: "Organisasjonsnummer",
+      },
+      tbcNote:
+        "Detaljer som vises som «Bekreftes senere» publiseres her så snart de er bekreftet.",
+    },
+    back: "Tilbake til kontakt",
   },
   footer: {
     statementLine1: "Grunnlagt i Norge.",

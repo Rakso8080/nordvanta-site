@@ -817,3 +817,28 @@ html[lang="ar"] .privacy-item dd {
     display: none !important;
   }
 }
+
+/* --------------------------------------------------------------------------
+   Legal page + form alert link
+   -------------------------------------------------------------------------- */
+
+.legal-block + .legal-block,
+.legal-block-spaced {
+  margin-top: clamp(2.75rem, 6vw, 5rem);
+}
+
+.legal-back {
+  margin-top: clamp(2.25rem, 5vw, 3.75rem);
+}
+
+.form-alert-direct {
+  margin-top: 0.6rem;
+  font-size: 0.95rem;
+}
+
+.form-alert-direct a {
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  word-break: break-word;
+}

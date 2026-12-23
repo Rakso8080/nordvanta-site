@@ -10,6 +10,7 @@ const LABEL: Record<PageKey, keyof Dictionary["nav"]> = {
   partnerships: "partnerships",
   about: "about",
   contact: "contact",
+  legal: "legal",
 };
 
 export default function Footer({ locale, dict }: { locale: Locale; dict: Dictionary }) {

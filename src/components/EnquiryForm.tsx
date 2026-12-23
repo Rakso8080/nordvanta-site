@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { useEffect, useId, useRef, useState, type FormEvent } from "react";
-import type { Locale } from "@/config/site";
+import { CONTACT, type Locale } from "@/config/site";
 import type { Dictionary } from "@/i18n";
 import { track } from "@/lib/track";
 import { useSound } from "./SoundProvider";
@@ -209,6 +209,11 @@ export default function EnquiryForm({
           <div className="form-alert" role="alert">
             <strong>{f.error.title}</strong>
             {errorMessage}
+            {CONTACT.email ? (
+              <p className="form-alert-direct">
+                <a href={`mailto:${CONTACT.email}`}>{CONTACT.email}</a>
+              </p>
+            ) : null}
           </div>
         ) : null}
 

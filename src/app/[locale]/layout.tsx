@@ -7,7 +7,7 @@ import "../responsive.css";
 import "../experience.css";
 import "../inner.css";
 import "../extras.css";
-import { LOCALES, SITE_URL, type Locale } from "@/config/site";
+import { CONTACT, LOCALES, SITE_URL, type Locale } from "@/config/site";
 import { getDictionary, LOCALE_DIR } from "@/i18n";
 import { SoundProvider } from "@/components/SoundProvider";
 import GlassPointer from "@/components/GlassPointer";
@@ -61,6 +61,19 @@ export const viewport: Viewport = {
   initialScale: 1,
 };
 
+/* Search engines: only facts that are confirmed. No address, rating or award claims. */
+const organizationData = {
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  name: "NORDVANTA",
+  url: `${SITE_URL}/`,
+  logo: `${SITE_URL}/images/icon-512.png`,
+  description:
+    "NORDVANTA is a Norwegian brand and export partner: a premium Norwegian mountain water concept inspired by Jotunheimen, and a single route to Norwegian products for international markets.",
+  address: { "@type": "PostalAddress", addressCountry: "NO" },
+  ...(CONTACT.email ? { email: CONTACT.email } : {}),
+};
+
 function isSupported(value: string): value is Locale {
   return (LOCALES as readonly string[]).includes(value);
 }
@@ -95,6 +108,10 @@ export default async function LocaleLayout({
                       <Footer locale={locale} dict={dict} />
         </SoundProvider>
         <Analytics />
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationData) }}
+        />
       </body>
     </html>
   );

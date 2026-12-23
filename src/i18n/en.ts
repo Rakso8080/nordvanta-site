@@ -3,6 +3,11 @@ const en = {
   name: "English",
   meta: {
     siteName: "NORDVANTA",
+    legal: {
+      title: "Legal, Privacy and Project Status — NORDVANTA",
+      description:
+        "Privacy notice, cookie note, company details and project status for the NORDVANTA concept site.",
+    },
     home: {
       title: "NORDVANTA — Norwegian Mountain Water & Export Partner",
       description:
@@ -45,6 +50,7 @@ const en = {
     partnerships: "Partnerships",
     about: "About",
     contact: "Contact",
+    legal: "Legal",
     enquire: "Start an enquiry",
     menu: "Menu",
     close: "Close",
@@ -94,6 +100,109 @@ const en = {
     concept: "Concept visualization",
     flagship: "Flagship",
     scroll: "Scroll",
+  },
+  legal: {
+    hero: {
+      eyebrow: "Legal",
+      titleLines: ["Legal, privacy", "and status."],
+      lead: "What this site is today, what we do with the details you send, and which company is responsible.",
+    },
+    status: {
+      eyebrow: "Project status",
+      title: "A concept in development.",
+      lead: "NORDVANTA is a concept in development. This section shows what is decided and what is still open.",
+      items: [
+        {
+          label: "Brand and direction",
+          text: "The NORDVANTA brand, the visual identity and the export-partner model are defined.",
+        },
+        {
+          label: "Norwegian mountain water",
+          text: "The water is a concept inspired by Jotunheimen. It is a visualisation, not a product for sale. Source, plant and specification are not confirmed or published.",
+        },
+        {
+          label: "Products and markets",
+          text: "The product categories show sourcing potential. They are not a shop. The United Arab Emirates, Qatar and Saudi Arabia are priority markets, not active markets.",
+        },
+        {
+          label: "Open items",
+          text: "Source and ownership, bottling facility, availability, laboratory analysis, certifications and prices are not confirmed. They will be published only when they are verified.",
+        },
+      ],
+    },
+    privacy: {
+      eyebrow: "Privacy notice",
+      title: "How we handle your details.",
+      lead: "This notice explains what happens to the details you send to NORDVANTA, and what rights you have.",
+      items: [
+        {
+          label: "What we collect",
+          text: "The details you enter in the form: name, company, country, email address, type of enquiry, products, estimated quantities and your message. We also use your IP address for a short time to stop spam.",
+        },
+        {
+          label: "Why we use them",
+          text: "Only to answer your enquiry and to follow up on the business conversation that follows.",
+        },
+        {
+          label: "Legal basis",
+          text: "We use your details because you asked us to contact you, and because we need them to answer a business request.",
+        },
+        {
+          label: "Who can see them",
+          text: "The NORDVANTA team, and the email service that delivers the form message to our inbox. We do not sell your details or use them for marketing.",
+        },
+        {
+          label: "Where they are stored",
+          text: "The form sends an email to the NORDVANTA inbox, and the message stays there. Our email provider processes it for us.",
+        },
+        {
+          label: "How long we keep them",
+          text: "Only as long as needed to answer your enquiry and handle the follow-up.",
+        },
+        {
+          label: "Your rights",
+          text: "You can ask to see, correct or delete your details. You can also complain to the Norwegian data protection authority (Datatilsynet). Please write to us first.",
+        },
+        {
+          label: "Statistics",
+          text: "This site loads no statistics tool unless one is configured. When one is configured, it is a tool without cookies.",
+        },
+      ],
+    },
+    cookies: {
+      eyebrow: "Cookies",
+      title: "Cookies and technology.",
+      lead: "What this site stores on your device, and what it does not.",
+      items: [
+        {
+          label: "No tracking",
+          text: "This site sets no advertising or tracking cookies. It does not store your language choice in a cookie.",
+        },
+        {
+          label: "Other parties",
+          text: "If a statistics tool is configured, it works without cookies. The fonts are loaded from this site, not from an outside font service.",
+        },
+        {
+          label: "Technical logs",
+          text: "Our host keeps short technical logs, including IP address, to keep the site available and safe.",
+        },
+      ],
+    },
+    company: {
+      eyebrow: "Company details",
+      title: "Who is responsible for your details.",
+      lead: "NORDVANTA in Norway is responsible for the details you send through this site.",
+      rows: {
+        name: "Company name",
+        country: "Country",
+        email: "Business email",
+        location: "Business location",
+        org: "Organisation number",
+      },
+      tbcNote:
+        "Details shown as “To be confirmed” are published here as soon as they are confirmed.",
+    },
+    back: "Back to contact",
   },
   footer: {
     statementLine1: "Founded in Norway.",
